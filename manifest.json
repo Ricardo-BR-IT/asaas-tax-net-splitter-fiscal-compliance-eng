@@ -1,0 +1,29 @@
+{
+  "slug": "asaas-tax-net-splitter-fiscal-compliance-eng",
+  "name": "Asaas Tax-Net Splitter & Fiscal Compliance Engine",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • B2B SaaS & Marketplace Tax Automation",
+  "pitch_summary": "Automates the precise calculation and withholding of Brazilian federal taxes (ISS, IRRF, CSLL, PIS, COFINS) on split payments, ensuring net-of-tax settlements are deposited into sub-account wallets while generating compliant fiscal metadata for NFS-e issuance.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_net_settlement_with_withholding",
+    "generate_fiscal_metadata_for_nfs_e",
+    "reconcile_split_payout_against_tax_liability"
+  ],
+  "sample_payload": {
+    "gross_amount": 1500.0,
+    "iss_rate": 0.05,
+    "irrf_rate": 0.015,
+    "csll_pis_cofins_rate": 0.0465,
+    "apply_split_fee_deduction": true,
+    "vendor_id": "cus_000123456789",
+    "currency": "BRL"
+  },
+  "scopes": [
+    "payments_read",
+    "payments_write",
+    "financial_transactions_read",
+    "subaccounts_write"
+  ],
+  "payment_url": "https://buy.stripe.com/aFabJ3eExg8G5C46g39MZ41"
+}
